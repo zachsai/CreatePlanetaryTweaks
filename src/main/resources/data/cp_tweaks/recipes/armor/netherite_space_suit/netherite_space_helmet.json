@@ -1,21 +1,34 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "key": {
-    "#": {
-      "tag": "forge:plates/reinforced_ostrum"
-    },
-    "G": {
-      "item": "minecraft:glass_pane"
-    },
-    "N": {
-      "item": "ad_astra:space_helmet"
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "key": {
+          "#": {
+            "tag": "forge:plates/reinforced_ostrum"
+          },
+          "G": {
+            "item": "minecraft:glass_pane"
+          },
+          "N": {
+            "item": "ad_astra:space_helmet"
+          }
+        },
+        "pattern": [
+          "#N#",
+          "#G#"
+        ],
+        "result": {
+          "item": "ad_astra:netherite_space_helmet"
+        }
+      }
     }
-  },
-  "pattern": [
-    "#N#",
-    "#G#"
-  ],
-  "result": {
-    "item": "ad_astra:netherite_space_helmet"
-  }
+  ]
 }

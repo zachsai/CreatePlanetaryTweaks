@@ -1,21 +1,34 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "key": {
-    "#": {
-      "tag": "forge:plates/steel"
-    },
-    "G": {
-      "item": "minecraft:glass_pane"
-    },
-    "V": {
-      "item": "cp_tweaks:void_wormed_helmet"
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "key": {
+          "#": {
+            "tag": "forge:plates/steel"
+          },
+          "G": {
+            "item": "minecraft:glass_pane"
+          },
+          "V": {
+            "item": "cp_tweaks:void_wormed_helmet"
+          }
+        },
+        "pattern": [
+          "#V#",
+          "#G#"
+        ],
+        "result": {
+          "item": "ad_astra:space_helmet"
+        }
+      }
     }
-  },
-  "pattern": [
-    "#V#",
-    "#G#"
-  ],
-  "result": {
-    "item": "ad_astra:space_helmet"
-  }
+  ]
 }

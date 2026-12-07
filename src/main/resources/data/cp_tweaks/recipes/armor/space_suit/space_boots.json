@@ -1,21 +1,34 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "key": {
-    "#": {
-      "tag": "forge:plates/steel"
-    },
-    "W": {
-      "item": "minecraft:white_wool"
-    },
-    "V": {
-      "item": "cp_tweaks:void_wormed_boots"
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ad_astra"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "key": {
+          "#": {
+            "tag": "forge:plates/steel"
+          },
+          "W": {
+            "item": "minecraft:white_wool"
+          },
+          "V": {
+            "item": "cp_tweaks:void_wormed_boots"
+          }
+        },
+        "pattern": [
+          "WVW",
+          "# #"
+        ],
+        "result": {
+          "item": "ad_astra:space_boots"
+        }
+      }
     }
-  },
-  "pattern": [
-    "WVW",
-    "# #"
-  ],
-  "result": {
-    "item": "ad_astra:space_boots"
-  }
+  ]
 }
