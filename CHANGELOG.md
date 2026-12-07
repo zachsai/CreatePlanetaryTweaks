@@ -15,7 +15,10 @@ First release for Minecraft 1.21.1 on NeoForge, ported from the 1.20.1 Forge ver
 ## Integration notes for 1.21.1
 - Create 6, Twilight Forest, L_Ender's Cataclysm, Serene Seasons, JEI, and JER all work
   as before.
-- Ad Astra and Alex's Mobs never officially updated past 1.20.1 — the community
+- Official Ad Astra now has 1.21.1 builds for NeoForge and Fabric (from 1.16.19
+  on August 28, 2026; latest is 1.16.26 on September 13, 2026). Community ports
+  that keep the same mod id should pick up the integration.
+- Alex's Mobs never officially updated past 1.20.1 — the community
   1.21.1 ports (which keep the same mod ids) are supported instead.
 - Blue Skies and Consecration have no 1.21.1 versions; their content stays dormant
   until such versions exist.
