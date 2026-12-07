@@ -1,10 +1,12 @@
 {
   "type": "minecraft:stonecutting",
-  "count": 1,
   "ingredient": {
     "tag": "minecraft:saplings"
   },
-  "result": "cp_tweaks:spring",
+  "result": {
+    "id": "cp_tweaks:spring",
+    "count": 1
+  },
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",

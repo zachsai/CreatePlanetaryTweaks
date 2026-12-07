@@ -1,10 +1,12 @@
 {
   "type": "minecraft:stonecutting",
-  "count": 1,
   "ingredient": {
     "tag": "minecraft:saplings"
   },
-  "result": "cp_tweaks:winter",
+  "result": {
+    "id": "cp_tweaks:winter",
+    "count": 1
+  },
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
