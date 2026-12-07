@@ -88,3 +88,5 @@ Gotcha: NeoForge 21.1.248 needs the ASM `resolutionStrategy.force` block in `bui
 | `forge:` condition/tag namespace | `neoforge:`/`c:` | conditions and tags respectively |
 
 When adding a new Create-type recipe, don't hand-write it from memory of the old format — extract a same-type example from the installed Create jar (`unzip -p create-*.jar data/create/recipe/<type>/<file>.json`) and match its shape.
+
+When opening, describing, or commenting on a PR for Zach, follow .claude/skills/zach-pr-writing.
