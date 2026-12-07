@@ -174,7 +174,9 @@ idea {
 tasks.register('publishCurseForge', net.darkhax.curseforgegradle.TaskPublishCurseForge) {
     apiToken = findProperty('curseforge_token') ?: System.getenv('CURSEFORGE_TOKEN')
 
-    def mainFile = upload(594527, jar)
+    // Upload the reobfJar output (SRG names, build/libs), not the dev-named jar task output (build/devlibs).
+    def mainFile = upload(594527, tasks.named('reobfJar').get().archiveFile)
+    dependsOn tasks.named('reobfJar')
     mainFile.displayName = "${mod_id}-neoforge-${minecraft_version}-${mod_version}"
     mainFile.releaseType = 'beta'
     mainFile.changelog = file('CHANGELOG.md').exists() ? file('CHANGELOG.md').text : 'See GitHub for changes.'
