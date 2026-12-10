@@ -95,7 +95,10 @@ side="BOTH"
 [[dependencies.cp_tweaks]]
 modId="sereneseasons"
 mandatory=false
-versionRange="[9.0.0.43,)"
+# Every Serene Seasons build made for 1.20.1 (9.0.0.43 up to 9.3.0.27). Builds 9.1+ need
+# Forge 47.3+ and GlitchCore and enforce that themselves; capping below 9.1 here would
+# lock Forge players out of current Serene Seasons, so the cap sits above the 1.20.1 line.
+versionRange="[9.0.0.43,9.4)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.cp_tweaks]]
