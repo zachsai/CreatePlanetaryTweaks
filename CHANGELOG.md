@@ -5,7 +5,7 @@ Fixes items and blocks that showed as purple and black missing-texture cubes.
 - Fixed: the Create Planetary Tweaks logo block now shows its logo.
 - Fixed: the Weird Satellite now shows its 3D model.
 - Fixed: the Arachnarch venom bottle, venom bucket and venom liquid now show correctly.
-- Fixed: the six Serene Seasons stonecutter recipes (saplings into season items) now load.
+- Fixed: the six Serene Seasons stonecutter recipes (saplings into the season icons) now load.
 - No blocks or items were renamed or removed, so existing worlds keep their stuff.
 
 # 1.1.0 — Minecraft 1.21.1 / NeoForge
