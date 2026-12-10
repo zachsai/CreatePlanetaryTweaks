@@ -95,7 +95,10 @@ side="BOTH"
 [[dependencies.cp_tweaks]]
 modId="sereneseasons"
 mandatory=false
-versionRange="[9.0.0.43,)"
+# Only Serene Seasons builds made for 1.20.1: 9.0.0.43 to 9.0.0.46, 9.1.0.x and 9.3.0.27.
+# 9.1+ needs Forge 47.3+ (and GlitchCore) and refuses to load on older Forge/NeoForge 47.1.x by
+# itself, so players on NeoForge 47.1.x should use 9.0.0.46. 9.4+ is for Minecraft 1.20.6.
+versionRange="[9.0.0.43,9.4)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.cp_tweaks]]
