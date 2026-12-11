@@ -1,3 +1,7 @@
+# 1.1.2 (Minecraft 1.21.1, NeoForge)
+
+New item art for the Desh armor set, the Glacian engine parts, the Ignitium engine and the reinforced rocket fin and nose cone. No gameplay changes. Existing worlds are safe.
+
 # 1.1.1 (Minecraft 1.21.1, NeoForge)
 
 Fixes items and blocks that showed as purple and black missing-texture cubes.
