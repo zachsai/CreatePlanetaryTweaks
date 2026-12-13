@@ -1,7 +1,7 @@
 modLoader="javafml" #mandatory
 loaderVersion="${loader_version_range}" #mandatory
 license="${mod_license}"
-issueTrackerURL="https://github.com/celsiusqc/CreatePlanetaryTweaks/issues" #optional
+issueTrackerURL="https://github.com/zachsai/CreatePlanetaryTweaks/issues" #optional
 
 [[mods]] #mandatory
 modId="${mod_id}" #mandatory

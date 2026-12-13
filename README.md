@@ -1,27 +1,24 @@
+# Create Planetary Tweaks
 
-Installation information
-=======
+Integration tweaks between Create, space mods, and adventure mods. Adds cross-mod tools, armor, and materials with soft dependencies: every companion mod is optional, and content for a mod only shows up when that mod is installed.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions at [github](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## Supported versions
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+- Minecraft 1.21.1
+- NeoForge 21.1.0 or newer (built against 21.1.248)
 
-> **Note**: For Eclipse, use tasks in `Launch Group` instead of ones founds in `Java Application`. A preparation task must run before launching the game. NeoGradle uses launch groups to do these subsequently.
+## Required dependencies
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+- Minecraft 1.21.1
+- NeoForge
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+Everything else is optional.
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## Links
+
+- CurseForge: https://www.curseforge.com/minecraft/mc-mods/create-planetary-tweaks
+- Issues: https://github.com/zachsai/CreatePlanetaryTweaks/issues
+
+## License
+
+License: All Rights Reserved. See LICENSE.
