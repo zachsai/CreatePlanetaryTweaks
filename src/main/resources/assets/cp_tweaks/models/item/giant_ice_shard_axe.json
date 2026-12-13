@@ -6,7 +6,7 @@
       "layer0": "cp_tweaks:item/ice_shard/axe"
     }
   },
-  "loader": "forge:separate_transforms",
+  "loader": "neoforge:separate_transforms",
   "perspectives": {
     "gui": {
       "elements": [
