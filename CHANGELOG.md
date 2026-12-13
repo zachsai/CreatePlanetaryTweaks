@@ -1,3 +1,12 @@
+# 1.1.3 (Minecraft 1.21.1, NeoForge)
+
+Fixes for the copper tools and the giant ice shard tools, plus a new look for worn Desh armor.
+
+- Fixed: the copper sword, axe, pickaxe, shovel and hoe can be crafted again.
+- Fixed: the Giant Ice Shard Sword and Giant Ice Shard Axe show their real models instead of purple and black.
+- Changed: worn Desh armor has new original art.
+- No blocks, items or recipes were renamed or removed, so existing worlds keep their stuff.
+
 # 1.1.2 (Minecraft 1.21.1, NeoForge)
 
 New item art for the Desh armor set, the Glacian engine parts, the Ignitium engine and the reinforced rocket fin and nose cone. No gameplay changes. Existing worlds are safe.
